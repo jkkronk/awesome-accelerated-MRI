@@ -59,6 +59,7 @@ Unrolled / physics-driven networks, transformers, state-space models and other e
 
 | Title | Short | Year | PDF | CODE |
 | :-----|:---:|:---:|:----:|:----:|
+| One Block Is Enough: LoopMR for Accelerated MRI Reconstruction | Shared-weight unrolled network reusing a single Restormer block | 2026 | [PDF](https://arxiv.org/abs/2611.14947) | [CODE](https://github.com/hym97/LoopMR) |
 | Scalable Unrolled Chains for MRI Reconstruction | Memory-efficient training of deep unrolled cascades (WACV 2027) | 2026 | [PDF](https://arxiv.org/abs/2610.33695) | [CODE](https://github.com/emehillaj/scalable-unrolled-mri) |
 | AGGR-Mamba: Mamba-based Network with Attention-Guided Gated Residual Refinement for Undersampled MRI Reconstruction | Mamba output-stage residual refinement (BIBM 2026) | 2026 | [PDF](https://arxiv.org/abs/2610.28291) |  |
 | Awaken, Then Scale: Tiny Adaptation for MRI Reconstruction | Tiny one-slice adaptation of recon nets | 2026 | [PDF](https://arxiv.org/abs/2609.31813) |  |
